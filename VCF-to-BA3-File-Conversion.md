@@ -63,10 +63,17 @@ The `gsum` program also provides detailed summaries for individuals, populations
 where `16_10.F` is an individual ID, `proxypop` is the temporary population ID, `RAD_0-91` is the locus name, and `C C` is the genotype of that individual at that locus. A second script can be run to associate individual IDs with populations. The script requires two input files: 
 * A data file in BA3 format
 * A map file that uniquely links individual IDs to population IDs 
-The map file can contain an entry for every individual. For example,
+
+The map file can contain an explicit entry for every individual. For example,
 ```
 indiv_1_p1 pop1
 indiv_2_p2 pop2
 indiv_3_p1 pop1
 indiv_4_p2 pop2
 ```
+or it can contain regular expressions (regex) that match one or more individuals to populations. For example
+```
+^indiv_[0-9]_p1 pop1
+^indiv_[0-9]_p2 pop2
+```
+which is equivalent to the previous map file, but more concise. You can learn more about regex here and interactively test your regex here.
