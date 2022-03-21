@@ -34,3 +34,8 @@ If you file is in bgzip-compressed VCF format it should have a name such as `myf
 bgzip myfile.vcf
 tabix myfile.vcf.gz
 ```
+To convert the file to BA3 format first move to the `ugnix/script` subdirectory where the bash scripts are found. If your compressed vcf and tabix index files are elsewhere first copy them to that directory. Assuming that we are converting myfile.vcf.gz located in the current working directory `ugnix/script` type the following:
+```
+./bcf2ba3 myfile.vcf.gz > myfile.ba3
+```
+This may take some time depending on the size of your vcf file. When it finishes there should be a second file `myfile.ba3` in BA3 format.
