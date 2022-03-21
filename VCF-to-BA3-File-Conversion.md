@@ -80,3 +80,17 @@ which is equivalent to the previous map file, but more concise. You can learn mo
 ```
 ./poptrans myfile.map myfile.ba3 > myfile_withpops.ba3
 ```
+Once again, you may use the `gsum` command to examine the new file with populations named. For example,
+```
+../gsum data15_17.ba3
+uGnix v0.2.1 gsum
+https://github.com/ugnix
+
+Getting populations and locus labels...
+Getting individuals and allele labels...
+
+no_pop: 2	 tot_no_ind: 13
+
+PopID: pop15	no_ind: 6	 no_loci: 17141
+PopID: pop17	no_ind: 7	 no_loci: 17141
+```
