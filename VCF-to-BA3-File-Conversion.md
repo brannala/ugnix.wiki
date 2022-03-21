@@ -13,8 +13,15 @@ Entering the following commands in the terminal should install everything:
 ```
 /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
 brew install bcftools gsl glib
-git clone https://github.com/brannala/ugnix.git; chmod +x ugnix/scripts/*
+
 cd ugnix; make all
 ```
 If the last command fails, you may not have a compiler installed and will probably need to install [Xcode](https://apps.apple.com/us/app/xcode/id497799835?mt=12) which is available free from Apple.
 
+### Linux (Ubuntu/Debian)
+Enter the following commands in a terminal (you will need an account with administrator permissions to run as sudo):
+```
+sudo apt install bcftools libgsl23 
+git clone https://github.com/brannala/ugnix.git; chmod +x ugnix/scripts/*
+cd ugnix; make all
+```
