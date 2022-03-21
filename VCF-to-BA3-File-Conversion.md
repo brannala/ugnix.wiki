@@ -29,7 +29,7 @@ cd ugnix; make all
 The conversion/manipulation utilities require the bash shell which is not directly available in Windows. The best option is to install the [Windows Linux subsystem](https://docs.microsoft.com/en-us/windows/wsl/install) available in Windows 10 or later and then follow the instructions for Linux/Ubuntu.
 
 ## Convert a compressed and indexed VCF file into BA3 format
-If your VCF file is not compressed into bgzip format first do the following (assumes your VCF file is named myfile.vcf):
+If you file is in bgzip-compressed VCF format it should have a name such as `myfile.vcf.gz`. There should also be a matching index file named `myfile.vcf.gz`. If your VCF file is not yet compressed into bgzip format and tabix indexed first do the following (assumes your VCF file is named `myfile.vcf`):
 ```
 bgzip myfile.vcf
 tabix myfile.vcf.gz
