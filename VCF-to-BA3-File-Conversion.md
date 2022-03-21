@@ -114,3 +114,4 @@ where these are population names contained in the BA3 format file named data_wit
 ```
 grep -f mypops.txt data_with_pops.ba3 > data_with_AL_CA_ON.ba3
 ```
+and the generated file `data_with_AL_CA_ON.ba3` now only contains data for the 3 specified populations.
