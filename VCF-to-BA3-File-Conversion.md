@@ -16,5 +16,5 @@ brew install bcftools gsl glib
 git clone https://github.com/brannala/ugnix.git; chmod +x ugnix/scripts/*
 cd ugnix; make all
 ```
-If the last command fails, you may not have a compiler installed and will probably need to install [Xcode](https://apps.apple.com/us/app/xcode/id497799835?mt=12)Xcode which is available free from Apple.
+If the last command fails, you may not have a compiler installed and will probably need to install [Xcode](https://apps.apple.com/us/app/xcode/id497799835?mt=12) which is available free from Apple.
 
