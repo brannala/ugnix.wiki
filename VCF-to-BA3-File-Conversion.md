@@ -94,3 +94,9 @@ no_pop: 2	 tot_no_ind: 13
 PopID: pop15	no_ind: 6	 no_loci: 17141
 PopID: pop17	no_ind: 7	 no_loci: 17141
 ```
+Note that if individual IDs are not specified in the map file (or not matched by the regex) those individuals will be omitted from the output file that is produced. Sometimes that is intentional. If you do not intend to remove individuals you can check that this has not occurred by using the unix commands:
+```
+wc -l myfile.ba3
+wc -l myfile_withpops.ba3
+```
+`wc -l` specifies the number of lines if the file that is its argument. If `myfile.ba3` is the file before running `poptrans` and `myfile_withpops.ba3` is the file produced they should have the same number of lines if no individuals were deleted, otherwise `myfile_withpops.ba3` may have fewer lines.
