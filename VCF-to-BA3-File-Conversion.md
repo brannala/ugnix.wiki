@@ -16,7 +16,7 @@ brew install bcftools tabix gsl glib
 git clone https://github.com/brannala/ugnix.git
 cd ugnix; make all
 ```
-If the last command fails, you may not have a compiler installed and will probably need to install [Xcode](https://apps.apple.com/us/app/xcode/id497799835?mt=12) which is available free from Apple.
+If the last command fails, you may not have a compiler installed and will probably need to install [Xcode](https://apps.apple.com/us/app/xcode/id497799835?mt=12) which is available free from Apple. After installing Xcode try running the last command again.
 
 ### Linux (Ubuntu/Debian)
 Enter the following commands in a terminal (you will need an account with administrator permissions to run as sudo):
