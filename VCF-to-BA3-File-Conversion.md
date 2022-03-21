@@ -60,5 +60,6 @@ The `gsum` program also provides detailed summaries for individuals, populations
 ```
 16_10.F proxypop RAD_0-91 C C
 ```
-where `16_10.F` is an individual ID, `proxypop` is the temporary population ID `RAD_0-91` is the locus name and `C C` is the genotype of that individual at that locus. 
+where `16_10.F` is an individual ID, `proxypop` is the temporary population ID, `RAD_0-91` is the locus name, and `C C` is the genotype of that individual at that locus. A second script can be run to associate individual IDs with populations. The script requires two input files: * A data file in BA3 format
+* A map file that uniquely links individual IDs to population IDs 
 
