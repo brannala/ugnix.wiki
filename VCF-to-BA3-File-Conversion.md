@@ -76,4 +76,7 @@ or it can contain regular expressions (regex) that match one or more individuals
 ^indiv_[0-9]_p1 pop1
 ^indiv_[0-9]_p2 pop2
 ```
-which is equivalent to the previous map file, but more concise. You can learn more about regex here and interactively test your regex here.
+which is equivalent to the previous map file, but more concise. You can learn more about regex here and interactively test your regex here. Once the map file has been created (assuming it is named `myfile.map`) you can create a new ba3 file with the population names assigned:
+```
+./poptrans myfile.map myfile.ba3 > myfile_withpops.ba3
+```
