@@ -38,4 +38,22 @@ To convert the file to BA3 format first move to the `ugnix/script` subdirectory 
 ```
 ./bcf2ba3 myfile.vcf.gz > myfile.ba3
 ```
-This may take some time depending on the size of your vcf file. When it finishes there should be a second file `myfile.ba3` in BA3 format.
+This may take some time depending on the size of your vcf file. When it finishes there should be a second file `myfile.ba3` in BA3 format. You can now use some of the ugnix command line tools to peruse the contents of the ba3 file and check that the conversion went as expected.
+Assuming you are still in the script subdirectory, typing:
+```
+../gsum myfile.ba3
+```
+produces a summary of the file contents. For example, 
+```bruce@T15-Gen-2i:jepri$ ./gsum race15_17.ba3 
+uGnix v0.2.1 gsum
+https://github.com/ugnix
+
+Getting populations and locus labels...
+Getting individuals and allele labels...
+
+no_pop: 2	 tot_no_ind: 13
+
+PopID: pop15	no_ind: 6	 no_loci: 17141
+PopID: pop17	no_ind: 7	 no_loci: 17141
+```
+
