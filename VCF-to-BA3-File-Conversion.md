@@ -3,7 +3,7 @@ Here we describe how to convert population genomic datasets in Variant Call Form
 ## Installing bcftools and uGnix
 ### Mac
 * Install the [Homebrew](https://docs.brew.sh/Installation) package manager. 
-* Install bcftools: `brew install bcftools`
+* Install bcftools: `brew install bcftools tabix`
 * Install the Gnu Scientific Library and Glib needed to use uGnix programs: `brew install gsl glib`
 * Clone a local copy of uGnix: `git clone https://github.com/brannala/ugnix.git`
 * Make scripts executable: `chmod +x ugnix/scripts/*`
@@ -12,8 +12,8 @@ Here we describe how to convert population genomic datasets in Variant Call Form
 Entering the following commands in the terminal should install everything:
 ```
 /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
-brew install bcftools gsl glib
-
+brew install bcftools tabix gsl glib
+git clone https://github.com/brannala/ugnix.git
 cd ugnix; make all
 ```
 If the last command fails, you may not have a compiler installed and will probably need to install [Xcode](https://apps.apple.com/us/app/xcode/id497799835?mt=12) which is available free from Apple.
@@ -29,3 +29,4 @@ cd ugnix; make all
 The conversion/manipulation utilities require the bash shell which is not directly available in Windows. The best option is to install the [Windows Linux subsystem](https://docs.microsoft.com/en-us/windows/wsl/install) available in Windows 10 or later and then follow the instructions for Linux/Ubuntu.
 
 ## Convert a compressed and indexed VCF file into BA3 format
+If your VCF file is not compressed into bgzip format
