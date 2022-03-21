@@ -6,10 +6,15 @@ Here we describe how to convert population genomic datasets in Variant Call Form
 * Install bcftools: `brew install bcftools`
 * Install the Gnu Scientific Library and Glib needed to use uGnix programs: `brew install gsl glib`
 * Clone a local copy of uGnix: `git clone https://github.com/brannala/ugnix.git`
+* Make scripts executable: `chmod +x ugnix/scripts/*`
+* Compile uGnix programs: `cd ugnix; make all`
 
 Entering the following commands in the terminal should install everything:
 ```
 /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
 brew install bcftools gsl glib
-git clone https://github.com/brannala/ugnix.git; cd ugnix/scripts; chmod +x *
+git clone https://github.com/brannala/ugnix.git; chmod +x ugnix/scripts/*
+cd ugnix; make all
 ```
+If the last command fails, you may not have a compiler installed and will probably need to install [Xcode](https://apps.apple.com/us/app/xcode/id497799835?mt=12)Xcode which is available free from Apple.
+
