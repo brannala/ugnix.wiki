@@ -56,4 +56,5 @@ no_pop: 2	 tot_no_ind: 13
 PopID: pop15	no_ind: 6	 no_loci: 17141
 PopID: pop17	no_ind: 7	 no_loci: 17141
 ```
+The `gsum` program also provides detailed summaries for individuals, populations and loci. Enter `../gsum -h` to see a complete list of command line options.
 
