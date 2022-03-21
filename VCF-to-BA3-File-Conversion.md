@@ -27,4 +27,4 @@ cd ugnix; make all
 ```
 
 ### Windows
-The conversion/manipulation utilities require the bash shell which is not directly available in Windows. The best option is to install the Windows Linux subsystem available in Windows 10 or later and then follow the instructions for Linux/Ubuntu.
+The conversion/manipulation utilities require the bash shell which is not directly available in Windows. The best option is to install the [Windows Linux subsystem](https://docs.microsoft.com/en-us/windows/wsl/install) available in Windows 10 or later and then follow the instructions for Linux/Ubuntu.
