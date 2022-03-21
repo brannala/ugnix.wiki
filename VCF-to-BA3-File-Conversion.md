@@ -99,4 +99,4 @@ Note that if individual IDs are not specified in the map file (or not matched by
 wc -l myfile.ba3
 wc -l myfile_withpops.ba3
 ```
-`wc -l` specifies the number of lines if the file that is its argument. If `myfile.ba3` is the file before running `poptrans` and `myfile_withpops.ba3` is the file produced they should have the same number of lines if no individuals were deleted, otherwise `myfile_withpops.ba3` may have fewer lines.
+`wc -l` specifies the number of lines in the file that is its argument. If `myfile.ba3` is the file before running `poptrans` and `myfile_withpops.ba3` is the file produced they should have the same number of lines if no individuals were deleted, otherwise `myfile_withpops.ba3` may have fewer lines.
