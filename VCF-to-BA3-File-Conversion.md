@@ -56,5 +56,9 @@ no_pop: 2	 tot_no_ind: 13
 PopID: pop15	no_ind: 6	 no_loci: 17141
 PopID: pop17	no_ind: 7	 no_loci: 17141
 ```
-The `gsum` program also provides detailed summaries for individuals, populations and loci. Enter `../gsum -h` to see a complete list of command line options.
+The `gsum` program also provides detailed summaries for individuals, populations and loci. Enter `../gsum -h` to see a complete list of command line options. VCF files usually do not contain information about population sources of individuals. This information is usually found in one or more additional metadata files. The BA3 format is intended for use in population genetics and includes a population ID and individual ID for each entry. By default the conversion program gives every individual the population label "proxypop." A typical line of the BA3 file is as follows:
+```
+16_10.F proxypop RAD_0-91 C C
+```
+where `16_10.F` is an individual ID, `proxypop` is the temporary population ID `RAD_0-91` is the locus name and `C C` is the genotype of that individual at that locus. 
 
