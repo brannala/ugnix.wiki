@@ -114,7 +114,7 @@ where these are population names contained in the BA3 format file named data_wit
 ```
 grep -f mypops.txt data_with_pops.ba3 > data_with_AL_CA_ON.ba3
 ```
-and the generated file `data_with_AL_CA_ON.ba3` now only contains data for the 3 specified populations. For example, I start with a file for 35 populations and reduce it to 3 populations (pop15, pop34 and pop35) using the command:
+and the generated file `data_with_AL_CA_ON.ba3` now only contains data for the 3 specified populations. For example, I start with a file for 21 populations and reduce it to 3 populations (pop15, pop34 and pop35) using the command:
 ```
 grep -f popfilter.txt allpopsrace.ba3 > test.ba3
 ```
@@ -138,4 +138,38 @@ no_pop: 3	 tot_no_ind: 20
 PopID: pop15	no_ind: 6	 no_loci: 17141
 PopID: pop34	no_ind: 7	 no_loci: 17141
 PopID: pop35	no_ind: 7	 no_loci: 17141
+```
+You can, of course, use an inverse grep search to instead exclude the populations listed in file. Taking our previous example but using `grep -v` instead:
+```
+grep -v -f popfilter.txt allpopsrace.ba3 > test_exclude.ba3
+```
+and examining the output using `gsum` gives:
+```
+./gsum test_exclude.ba3 
+uGnix v0.2.1 gsum
+https://github.com/ugnix
+
+Getting populations and locus labels...
+Getting individuals and allele labels...
+
+no_pop: 18	 tot_no_ind: 139
+
+PopID: pop16	no_ind: 8	 no_loci: 17141
+PopID: pop17	no_ind: 7	 no_loci: 17141
+PopID: pop18	no_ind: 7	 no_loci: 17141
+PopID: pop19	no_ind: 7	 no_loci: 17141
+PopID: pop20	no_ind: 7	 no_loci: 17141
+PopID: pop21	no_ind: 8	 no_loci: 17141
+PopID: pop22	no_ind: 8	 no_loci: 17141
+PopID: pop23	no_ind: 8	 no_loci: 17141
+PopID: pop24	no_ind: 8	 no_loci: 17141
+PopID: pop25	no_ind: 7	 no_loci: 17141
+PopID: pop26	no_ind: 8	 no_loci: 17141
+PopID: pop27	no_ind: 8	 no_loci: 17141
+PopID: pop28	no_ind: 8	 no_loci: 17141
+PopID: pop29	no_ind: 6	 no_loci: 17141
+PopID: pop30	no_ind: 9	 no_loci: 17141
+PopID: pop31	no_ind: 8	 no_loci: 17141
+PopID: pop32	no_ind: 9	 no_loci: 17141
+PopID: pop33	no_ind: 8	 no_loci: 17141
 ```
