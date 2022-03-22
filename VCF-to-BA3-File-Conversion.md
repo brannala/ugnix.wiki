@@ -114,4 +114,28 @@ where these are population names contained in the BA3 format file named data_wit
 ```
 grep -f mypops.txt data_with_pops.ba3 > data_with_AL_CA_ON.ba3
 ```
-and the generated file `data_with_AL_CA_ON.ba3` now only contains data for the 3 specified populations.
+and the generated file `data_with_AL_CA_ON.ba3` now only contains data for the 3 specified populations. For example, I start with a file for 35 populations and reduce it to 3 populations (pop15, pop34 and pop35) using the command:
+```
+grep -f popfilter.txt allpopsrace.ba3 > test.ba3
+```
+where `popfilter.txt` has 3 lines with entries:
+```
+pop15
+pop34
+pop35
+```
+I now display the details of the newly-created 3 population data file using `gsum`:
+```
+./gsum test.ba3 
+uGnix v0.2.1 gsum
+https://github.com/ugnix
+
+Getting populations and locus labels...
+Getting individuals and allele labels...
+
+no_pop: 3	 tot_no_ind: 20
+
+PopID: pop15	no_ind: 6	 no_loci: 17141
+PopID: pop34	no_ind: 7	 no_loci: 17141
+PopID: pop35	no_ind: 7	 no_loci: 17141
+```
