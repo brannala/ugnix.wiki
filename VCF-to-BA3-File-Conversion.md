@@ -100,6 +100,7 @@ wc -l myfile.ba3
 wc -l myfile_withpops.ba3
 ```
 `wc -l` specifies the number of lines in the file that is its argument. If `myfile.ba3` is the file before running `poptrans` and `myfile_withpops.ba3` is the file produced they should have the same number of lines if no individuals were deleted, otherwise `myfile_withpops.ba3` may have fewer lines.
+
 ## Using Unix to filter BA3 format data files
 Now that the data are in a BA3 line-oriented format it is relatively simple to create subsets of the data filtered according to individuals, loci or populations.
 
@@ -173,3 +174,5 @@ PopID: pop31	no_ind: 8	 no_loci: 17141
 PopID: pop32	no_ind: 9	 no_loci: 17141
 PopID: pop33	no_ind: 8	 no_loci: 17141
 ```
+### Generate a file with a subset of individuals
+In a similar way we can generate a file that only contains data for individuals listed in a file, `indiv.txt` for example, with one individual ID per line. Or we can exclude one or more individuals using `grep` with the -v option. 
