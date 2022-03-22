@@ -199,5 +199,29 @@ PopID: pop16	no_ind: 1	 no_loci: 17141
 PopID: pop33	no_ind: 1	 no_loci: 17141
 
 ```
+### Generate a file with a subset of loci
+Similarly we can provide a list of the names of loci in a file (1 per line) and exclude (or include exclusively) those loci in the data file
+using a grep filter. For example, to exclude the loci with names listed in the file loci.txt we use:
+```
+grep -v -f loci.txt allpopsrace.ba3
+```
+### Filtering loci that have completely missing data
+Many next-generation sequencing datasets have a large amount of missing data. The BayesAss program requires at least one genotype for each locus so loci with entirely missing data should be filtered out of the BA3 data file. When collecting subsets of data for individuals or populations one can also create loci with missing data for all the individuals in that subset -- such loci should be filtered out of that sub-dataset. The ugnix bash script command `rmemptylocus` will remove all loci from a dataset that have only missing data. The usage (applied to the 2 individual dataset we generated earlier) is as follows:
+```
+./rmemptylocus 2ind.ba3 > 2indf.ba3
+```
+Now, examining the file produced with `gsum` gives:
+```
+./gsum 2indf.ba3 
+uGnix v0.2.1 gsum
+https://github.com/ugnix
 
+Getting populations and locus labels...
+Getting individuals and allele labels...
 
+no_pop: 2	 tot_no_ind: 2
+
+PopID: pop16	no_ind: 1	 no_loci: 15417
+PopID: pop33	no_ind: 1	 no_loci: 15417
+``` 
+Note that our original filtered 2 individual file had 17,141 loci and after removing loci with all missing data there are 15,417 loci remaining, so there were 1,724 loci with all missing data for those two individuals.
