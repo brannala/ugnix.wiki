@@ -175,4 +175,29 @@ PopID: pop32	no_ind: 9	 no_loci: 17141
 PopID: pop33	no_ind: 8	 no_loci: 17141
 ```
 ### Generate a file with a subset of individuals
-In a similar way we can generate a file that only contains data for individuals listed in a file, `indiv.txt` for example, with one individual ID per line. Or we can exclude one or more individuals using `grep` with the -v option. 
+In a similar way we can generate a file that only contains data for individuals listed in a file, `indiv.txt` for example, with one individual ID per line. Or we can exclude one or more individuals using `grep` with the -v option. For example, suppose `indiv.txt` has two lines with individual IDs as follows:
+```
+33_1.F                                                                                                                                    
+16_9.F
+```
+These are IDs for one individual (33_1.F) from population 33 and another (16_9.F) from population 16. We now apply the command:
+```
+grep -f indiv.txt allpopsrace.ba3 > 2ind.ba3
+```
+and  then examine the result:
+```
+./gsum 2ind.ba3 
+uGnix v0.2.1 gsum
+https://github.com/ugnix
+
+Getting populations and locus labels...
+Getting individuals and allele labels...
+
+no_pop: 2	 tot_no_ind: 2
+
+PopID: pop16	no_ind: 1	 no_loci: 17141
+PopID: pop33	no_ind: 1	 no_loci: 17141
+
+```
+
+
